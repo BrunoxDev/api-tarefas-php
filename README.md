@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)).
 > Skill: **PHP** · Nível: **Intermediário**
 
 ## O que é
@@ -16,10 +16,14 @@ curl http://localhost:8000/tarefas
 curl -X POST http://localhost:8000/tarefas -H 'Content-Type: application/json' -d '{"titulo":"Estudar PHP"}'
 ```
 
-## O que este projeto demonstra
-- Roteamento manual por método + caminho
-- JSON de entrada/saída e códigos HTTP (200/201/404)
-- Persistência simples em arquivo com lock
 
 ## Autor
-Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor Front-end, Back-end e Mobile, Guarulhos/SP.
+Eu, Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor, de Guarulhos/SP.
+
+## Habilidades desenvolvidas
+
+Neste projeto, desenvolvi e pratiquei:
+
+- API REST em PHP puro
+- Roteamento por método HTTP e caminho
+- Persistência em arquivo JSON com lock
